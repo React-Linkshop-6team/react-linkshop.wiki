@@ -33,3 +33,5 @@ PR은 몇 번 해보셔서 아시겠지만, 자신이 기능 개발 및 수정 �
 - (깃허브 레포 탭 알아보기)https://velog.io/@bami/GitHub-%EA%B9%83%ED%97%88%EB%B8%8C-%EB%A6%AC%ED%8F%AC%EC%A7%80%ED%86%A0%EB%A6%AC%EC%9D%98-%ED%83%AD-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0
 
 - (깃허브 오가니제이션을 통한 체계적인 개발 문화) https://engineerinsight.tistory.com/104
+
+- (이슈/마일스톤/프로젝트 관리) https://applecider2020.tistory.com/27
