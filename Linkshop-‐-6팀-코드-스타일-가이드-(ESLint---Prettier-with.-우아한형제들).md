@@ -4,6 +4,16 @@
 (참고 사이트: https://techblog.woowahan.com/15903/)
 
 ---
+## ⭐️ 시작전 체크. 설정 적용 시 체크 
+1. github에서 clone
+2. 터미널에서 npm install 진행 (이유는, node_modules가 git에 안올라가기때문에 의존성 설치를 진행)
+3. 자기 로컬에 ESLint + Prettier 확장설치가 되어있는지)
+4. 설정 적용 테스트 
+```bash
+npm run lint     # ESLint로 코드 검사
+npm run format   # Prettier로 코드 포맷 자동 정리
+```
+---
 
 ## ✅ 사용 도구
 
