@@ -35,9 +35,13 @@ main ← 배포 브랜치
 1. `dev` 브랜치 기준으로 새로운 브랜치 생성
    ```bash
    git checkout dev  # dev 브랜치로 이동
-   git pull origin dev  # 최신 dev 반영
+   git pull origin dev  # 최신 dev 반영  
    git checkout -b feat/기능명  # 개인 기능 개발 브랜치 생성
    ```
+
+> 이때 pull 안 받고 바로 push 하면? conflict 에러날 수 있음., 그 이유는 다른 팀원이 feat 브랜치에서 기능 개발 후, pr 받고 dev에 merge 했는데, 내가 Pull 안 받고 작업을 하면 이미 merge된 dev와 내가 가져온 브랜치의 싱크가 맞지 않기 때문.
+
+<br>
 
 2. 작업 후 커밋 → 원격 저장소로 Push
    ```bash
