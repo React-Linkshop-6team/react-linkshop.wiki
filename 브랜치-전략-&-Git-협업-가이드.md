@@ -34,9 +34,9 @@ main ← 배포 브랜치
 
 1. `dev` 브랜치 기준으로 새로운 브랜치 생성
    ```bash
-   git checkout dev
-   git pull origin dev
-   git checkout -b feat/login-form
+   git checkout dev  # dev 브랜치로 이동
+   git pull origin dev  # 최신 dev 반영
+   git checkout -b feat/기능명  # 개인 기능 개발 브랜치 생성
    ```
 
 2. 작업 후 커밋 → 원격 저장소로 Push
