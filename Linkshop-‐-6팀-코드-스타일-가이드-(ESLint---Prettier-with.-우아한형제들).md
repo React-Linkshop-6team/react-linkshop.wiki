@@ -1,0 +1,90 @@
+# ✨ 팀 코드 스타일 가이드 (ESLint + Prettier)
+
+우리 팀은 협업 시 코드 스타일을 통일하기 위해 아래 도구들을 설정했습니다.
+(참고 사이트: https://techblog.woowahan.com/15903/)
+
+---
+
+## ✅ 사용 도구
+
+| 도구        | 설명                                           |
+|-------------|------------------------------------------------|
+| ESLint      | 코드 문법 검사기 및 코드 스타일 가이드 적용 도구 |
+| Prettier    | 코드 자동 포맷 도구                            |
+| VSCode 설정 | 저장 시 자동으로 코드 포맷 및 린팅 적용         |
+
+---
+
+## 📦 설치 명령어 (처음 1회만)
+
+터미널에서 다음 명령어를 실행해 주세요:
+
+```bash
+npm install -D eslint prettier eslint-plugin-react eslint-plugin-react-hooks eslint-plugin-import eslint-plugin-jsx-a11y
+```
+---
+
+## 🛠️ 프로젝트에 설정된 파일들
+
+프로젝트 루트에 다음 파일들이 포함되어 있습니다:
+```bash
+	•	.eslintrc.cjs: ESLint 설정
+	•	.eslintignore: ESLint 검사 제외 폴더
+	•	.prettierrc: Prettier 포맷 설정
+	•	.prettierignore: 포맷 제외 폴더
+	•	.vscode/settings.json: VSCode 에디터 자동 포맷 설정 (모든 팀원이 공유)
+```
+
+---
+## 🧑‍💻 VSCode 필수 설정
+
+1.	다음 두 가지 확장(Extension)을 설치해주세요:
+	•	ESLint
+
+아래 설정은 프로젝트 내부의 .vscode/settings.json에 포함되어있습니다.
+
+```bash
+{
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": true,
+    "source.fixAll.eslint": true
+  },
+  "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact"],
+  "editor.defaultFormatter": "esbenp.prettier-vscode"
+}
+```
+
+---
+
+## 🎯 주요 코드 스타일 규칙
+
+| 규칙| 내용 |
+| :- | :- |
+| 세미콜론 사용 여부 | ❌ 사용하지 않음 (semi: false) |
+| 따옴표 스타일 | ' (sigle quote 사용, "" 로 저장해도 강제로 변환) |
+| 들여쓰기 | 2칸 (tabWidth: 2) |
+| 최대 줄 길이 | 100자 (printWidth: 100) |
+| 마지막 쉼표(trailing comma) | ES5 기준으로 허용 |
+
+---
+
+## ✅ 적용 확인 방법
+
+	1.	임의의 JS/JSX 파일에 세미콜론을 넣고 저장해보세요.
+	2.	저장 시 자동으로 세미콜론이 제거된다면 설정이 잘 작동하는 것입니다.
+	3.	또는 다음 명령어로 수동 검사/포맷도 가능합니다:
+
+```bash
+npm run lint    # ESLint 검사
+npm run format  # Prettier로 코드 포맷
+```
+
+---
+
+## 📌 문제 해결 팁
+
+	•	저장 시 포맷이 안 될 경우:
+	•	VSCode 다시 시작
+	•	.vscode/settings.json이 제대로 설정되었는지 확인
+	•	파일 확장자가 .js, .jsx, .ts, .tsx인지 확인
