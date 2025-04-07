@@ -48,15 +48,6 @@ npx prettier --write . // 현재 디렉토리 전체 파일을 Prettier 스타�
 
 ## 🛠️ 프로젝트에 설정된 파일들
 
-프로젝트 루트에 다음 파일들이 포함되어 있습니다:
-```bash
-	•	.eslintrc.cjs: ESLint 설정
-	•	.eslintignore: ESLint 검사 제외 폴더
-	•	.prettierrc: Prettier 포맷 설정
-	•	.prettierignore: 포맷 제외 폴더
-	•	.vscode/settings.json: VSCode 에디터 자동 포맷 설정 (모든 팀원이 공유)
-```
-
 ---
 ## 🧑‍💻 VSCode 필수 설정
 
