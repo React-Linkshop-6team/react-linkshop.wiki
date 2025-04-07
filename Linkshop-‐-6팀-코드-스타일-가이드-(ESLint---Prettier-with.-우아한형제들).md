@@ -9,6 +9,17 @@
 2. 터미널에서 npm install 진행 (이유는, node_modules가 git에 안올라가기때문에 의존성 설치를 진행)
 3. 자기 로컬에 ESLint + Prettier 확장설치가 되어있는지)
 4. 설정 적용 테스트 
+
+
+## 📦 설치 명령어 (처음 1회만)
+
+터미널에서 다음 명령어를 실행해 주세요:
+
+```bash
+npm install -D eslint eslint-plugin-react eslint-plugin-react-hooks eslint-plugin-import eslint-plugin-jsx-a11y @eslint/js
+```
+
+
 ```bash
 npm run lint     # ESLint로 코드 검사
 npm run format   # Prettier로 코드 포맷 자동 정리
@@ -25,13 +36,7 @@ npm run format   # Prettier로 코드 포맷 자동 정리
 
 ---
 
-## 📦 설치 명령어 (처음 1회만)
 
-터미널에서 다음 명령어를 실행해 주세요:
-
-```bash
-npm install -D eslint prettier eslint-plugin-react eslint-plugin-react-hooks eslint-plugin-import eslint-plugin-jsx-a11y
-```
 ---
 
 ## 🛠️ 프로젝트에 설정된 파일들
