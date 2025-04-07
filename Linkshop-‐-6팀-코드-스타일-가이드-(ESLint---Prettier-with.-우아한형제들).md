@@ -16,7 +16,7 @@
 터미널에서 다음 명령어를 실행해 주세요:
 
 ```bash
-npm install -D eslint eslint-plugin-react eslint-plugin-react-hooks eslint-plugin-import eslint-plugin-jsx-a11y @eslint/js
+npm install -D eslint prettier eslint-plugin-react eslint-plugin-react-hooks eslint-plugin-import eslint-plugin-jsx-a11y @eslint/js
 ```
 
 
