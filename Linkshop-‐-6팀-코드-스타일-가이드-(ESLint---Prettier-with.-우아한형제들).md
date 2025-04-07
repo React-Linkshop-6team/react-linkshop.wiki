@@ -22,7 +22,14 @@ npm install -D eslint eslint-plugin-react eslint-plugin-react-hooks eslint-plugi
 
 ```bash
 npm run lint     # ESLint로 코드 검사
-npm run format   # Prettier로 코드 포맷 자동 정리
+npx prettier --write . #prettier 정상 동작하는지
+```
+
+```bash
+npm list --depth=0 // 이렇게 했는데, Prettier가 없는경우
+npm install -D prettier // 설치
+
+npx prettier --write . // 현재 디렉토리 전체 파일을 Prettier 스타일로 자동 포맷
 ```
 ---
 
