@@ -68,12 +68,12 @@ npx prettier --write . // 현재 디렉토리 전체 파일을 Prettier 스타�
 ```bash
 {
   "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.codeActionsOnSave": {
     "source.fixAll": true,
     "source.fixAll.eslint": true
   },
-  "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact"],
-  "editor.defaultFormatter": "esbenp.prettier-vscode"
+  "eslint.validate": ["javascript", "javascriptreact"]
 }
 ```
 
