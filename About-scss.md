@@ -3,6 +3,7 @@
 ## CSS(Cascading Style Sheets)란?
 웹 페이지의 스타일(색, 크기, 간격 등)을 정의하는 언어
 HTML 구조에 시각적인 표현을 더함
+
 <img width="234" alt="스크린샷 2025-04-08 오후 8 26 45" src="https://github.com/user-attachments/assets/550962a5-08a6-4a9f-bff5-3c1bf0a57df0" />
 
 ## SCSS란?(Sassy CSS (CSS의 확장 버전))
