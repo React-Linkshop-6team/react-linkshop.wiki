@@ -1,7 +1,6 @@
 # ✨ 팀 코드 스타일 가이드 (ESLint + Prettier)
 
-우리 팀은 협업 시 코드 스타일을 통일하기 위해 아래 도구들을 설정했습니다.
-(참고 사이트: https://techblog.woowahan.com/15903/)
+### 우리 팀은 협업 시 코드 스타일을 통일하기 위해 아래 도구들을 설정했습니다. (참고 사이트: https://techblog.woowahan.com/15903/)
 ---
 ## 먼저 ESLint 와 Prettier란?
 1. **ESLint**: JS & TS코드를 위한 정적 코드 분석 도구입니다. 정적 코드 분석이란, 코드를 실제로 실행하지 않고 코드의 문법, 스타일, 오류 등을 점검하는 것을 의미합니다. 
@@ -46,20 +45,15 @@ npx prettier --write . // 현재 디렉토리 전체 파일을 Prettier 스타�
 | Prettier    | 코드 자동 포맷 도구                            |
 | VSCode 설정 | 저장 시 자동으로 코드 포맷 및 린팅 적용         |
 
----
-
 
 ---
 
-## 🛠️ 프로젝트에 설정된 파일들
-
----
 ## 🧑‍💻 VSCode 필수 설정
 
 1.	다음 두 가지 확장(Extension)을 설치해주세요:
-	•	ESLint
+	•	ESLint, Prettier
 
-아래 설정은 프로젝트 내부의 .vscode/settings.json에 포함되어있습니다.
+아래 설정은 프로젝트 내부의 .vscode/settings.json에 포함되어있습니다. (VS Code에서 저장할 때 자동으로 Prettier 포맷팅 + ESLint fix까지 적용되도록 해주는 설정)
 
 ```bash
 {
@@ -69,7 +63,8 @@ npx prettier --write . // 현재 디렉토리 전체 파일을 Prettier 스타�
     "source.fixAll": true,
     "source.fixAll.eslint": true
   },
-  "eslint.validate": ["javascript", "javascriptreact"]
+  "eslint.validate": ["javascript", "javascriptreact"],
+  "prettier.requireConfig": true
 }
 ```
 
