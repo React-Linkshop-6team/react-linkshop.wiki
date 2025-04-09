@@ -1,4 +1,4 @@
-# ✨ 팀 코드 스타일 가이드 (ESLint + Prettier)
+# ✨ 팀 코드 스타일 가이드 (ESLint + Prettier) (ESLint   Prettier with. 우아한형제들) 
 
 ### 우리 팀은 협업 시 코드 스타일을 통일하기 위해 아래 도구들을 설정했습니다. (참고 사이트: https://techblog.woowahan.com/15903/)
 ---
